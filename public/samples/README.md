@@ -1,0 +1,1 @@
+Sample learning resource files can be added here. Demo seed records reference PDF paths to show the PDF resource flow. Replace these with licensed, client-approved sample PDFs before the client walkthrough.
