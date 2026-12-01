@@ -22,7 +22,7 @@ function uid() { return Math.random().toString(36).slice(2, 10) }
 function IconBox({ children, tint = 'violet' }: { children: React.ReactNode; tint?: string }) { return <span className={`icon-box ${tint}`}>{children}</span> }
 function App() {
   const [state, setState] = useState<DemoState>(loadState)
-  const [role, setRole] = useState<Role>(() => (localStorage.getItem(SESSION) as Role) || 'student')
+  const [role, setRole] = useState<Role>(() => { const saved=localStorage.getItem(SESSION); return saved==='tutor'||saved==='admin'||saved==='student'?saved:'student' })
   const [sidebarOpen, setSidebarOpen] = useState(false)
   const [toast, setToast] = useState('')
   const [query, setQuery] = useState('')
