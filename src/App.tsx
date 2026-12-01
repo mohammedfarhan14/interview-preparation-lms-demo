@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { NavLink, Route, Routes, useNavigate, useParams } from 'react-router-dom'
 import {
-  Activity, ArrowDownToLine, ArrowLeft, ArrowRight, Bell, BookOpen, Bookmark, Check,
+  Activity, ArrowLeft, ArrowRight, Bell, BookOpen, Bookmark, Check,
   ChevronDown, ChevronRight, CircleHelp, Clock3, CloudUpload, Compass, FileText, GraduationCap,
-  LayoutDashboard, Library, LogOut, Menu, MoreHorizontal, PlayCircle, Plus, Search, Settings,
+  LayoutDashboard, Library, Menu, MoreHorizontal, PlayCircle, Plus, Search,
   ShieldCheck, Sparkles, Star, Users, Video, X, ChartNoAxesCombined
 } from 'lucide-react'
 import { initialCourses } from './data'
