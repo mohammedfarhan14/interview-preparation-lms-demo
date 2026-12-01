@@ -34,7 +34,7 @@ No real credentials are required. Use the role selector in the top-right to swit
 
 ## Demo data and persistence
 
-The initial catalogue is seeded with interview-preparation courses. Changes to courses, bookmarks, completion and role selection are stored in this browser's localStorage. A local file selected in the resource form uses a browser object URL and is not uploaded to a server. Data is not shared between browsers or users.
+The initial catalogue is seeded with interview-preparation courses. Changes to courses, bookmarks, completion and role selection are stored in this browser's localStorage. A local file selected in the resource form is read into browser-local demo data and is not uploaded to a server. Data is not shared between browsers or users.
 
 Use **Clear site data** in browser settings (or remove the `prepwise-demo-state-v1`, `prepwise-demo-role-v1`, and `prepwise-demo-intro-seen` localStorage entries) to reset the demo to its initial state.
 
